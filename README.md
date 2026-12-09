@@ -2,8 +2,6 @@
 
 A score and card tracker for **Call Bridge**, the four-player trick-taking card game popular in Bangladesh.
 
-**Live:** https://callbridge-kohl.vercel.app
-
 ![Call Bridge Tracker estimating a call from a hand](docs/screenshot.png)
 
 ## What it does
